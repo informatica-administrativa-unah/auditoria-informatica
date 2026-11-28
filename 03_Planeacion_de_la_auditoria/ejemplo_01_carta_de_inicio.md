@@ -1,6 +1,6 @@
 # Ejemplo: carta de inicio de la auditoría
 
-Corresponde al [plan del caso resuelto](../../caso_resuelto/01_plan_de_auditoria.md). Empresa y personas inventadas.
+Corresponde al [plan del caso resuelto](../caso_resuelto/01_plan_de_auditoria.md). Empresa y personas inventadas.
 
 > Tegucigalpa, 2 de octubre de 2026
 >

@@ -1,6 +1,6 @@
 # Tema 01. Ejercicios
 
-Respondé con tus palabras. Las soluciones están en `../soluciones/soluciones_01.md`.
+Respondé con tus palabras. Las soluciones están en [soluciones.md](soluciones.md).
 
 ## Ejercicio 1
 

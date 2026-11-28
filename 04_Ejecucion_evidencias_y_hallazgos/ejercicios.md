@@ -41,7 +41,7 @@ Estas causas son síntomas. Reescribilas como causas raíz.
 
 ## Ejercicio 6
 
-Corré las pruebas de [`ejemplos/01_pruebas_con_sql.sql`](../ejemplos/01_pruebas_con_sql.sql). Para las ventas en domingo y los posibles duplicados, escribí qué preguntas le harías a la empresa antes de decidir si hay un hallazgo.
+Corré las pruebas de [`ejemplo_01_pruebas_con_sql.sql`](ejemplo_01_pruebas_con_sql.sql). Para las ventas en domingo y los posibles duplicados, escribí qué preguntas le harías a la empresa antes de decidir si hay un hallazgo.
 
 ## Ejercicio 7
 

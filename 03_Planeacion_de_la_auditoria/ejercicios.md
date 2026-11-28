@@ -1,6 +1,6 @@
 # Tema 03. Ejercicios
 
-Usá la [plantilla del plan](../../plantillas/plan_de_auditoria.md) para los ejercicios 8 a 10.
+Usá la [plantilla del plan](../plantillas/plan_de_auditoria.md) para los ejercicios 8 a 10.
 
 ## Ejercicio 1
 
