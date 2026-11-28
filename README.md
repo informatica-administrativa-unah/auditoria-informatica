@@ -30,9 +30,9 @@ Cada carpeta tiene lo mismo:
 ```
 03_Planeacion_de_la_auditoria/
 ├── teoria.md          el capítulo: explicación, casos resueltos, errores comunes y preguntas de repaso
-├── ejemplos/          un documento de ejemplo listo para leer
-├── ejercicios/        10 ejercicios de dificultad creciente
-└── soluciones/        respuestas modelo (en auditoría hay más de una respuesta correcta)
+├── ejemplo_*          un documento de ejemplo listo para leer
+├── ejercicios.md      10 ejercicios de dificultad creciente
+└── soluciones.md      respuestas modelo (en auditoría hay más de una respuesta correcta)
 ```
 
 ## La parte práctica

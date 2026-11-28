@@ -1,6 +1,6 @@
 # Ejemplo: informe de seguimiento a tres meses
 
-Seguimiento de la auditoría del [caso resuelto](../../caso_resuelto/03_informe_de_hallazgos.md). Datos inventados.
+Seguimiento de la auditoría del [caso resuelto](../caso_resuelto/03_informe_de_hallazgos.md). Datos inventados.
 
 Para: Gerencia General. Copia: Jefe de Tecnología. Fecha: 25 de enero de 2027.
 

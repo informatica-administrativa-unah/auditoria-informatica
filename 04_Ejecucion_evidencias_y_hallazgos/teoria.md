@@ -52,7 +52,7 @@ Si en la muestra aparece una falla, no se "completa" con otro caso para que dé 
 
 ## Análisis de datos con SQL
 
-El análisis de datos permite revisar el 100 % de las transacciones. Con la base de práctica del curso [`sql-de-cero-a-avanzado`](https://github.com/informatica-administrativa-unah/sql-de-cero-a-avanzado) podés hacer las mismas pruebas que haría un auditor. Las consultas están en [`ejemplos/01_pruebas_con_sql.sql`](ejemplos/01_pruebas_con_sql.sql) y se corren con `python datos/correr.py` del repo de SQL.
+El análisis de datos permite revisar el 100 % de las transacciones. Con la base de práctica del curso [`sql-de-cero-a-avanzado`](https://github.com/informatica-administrativa-unah/sql-de-cero-a-avanzado) podés hacer las mismas pruebas que haría un auditor. Las consultas están en [`ejemplo_01_pruebas_con_sql.sql`](ejemplo_01_pruebas_con_sql.sql) y se corren con `python datos/correr.py` del repo de SQL.
 
 ### Caso resuelto 1: seis pruebas sobre ventas y planilla
 
